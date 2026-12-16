@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 208" width="1180" height="208" role="img" aria-label="AI 智能客服链路：接入 — 理解 — 召回 — 生成 — 流式 — 闭环">
+  <title>AI 客服链路 · 从微信生态接入到效果评估的完整闭环</title>
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e8f0ff"/>
+    </linearGradient>
+    <pattern id="pgrid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#dce8fb" stroke-width=".6" opacity="0.85"/>
+    </pattern>
+  </defs>
+  <style>@keyframes rise { from { transform: translateY(8px); opacity: 0 } to { transform: translateY(0); opacity: 1 } }
+  .rise { animation: rise .65s cubic-bezier(.22,1,.36,1) both }
+  @media (prefers-reduced-motion: reduce) { .rise { animation: none } }</style>
+  <rect width="1180" height="208" rx="18" fill="url(#pbg)"/>
+  <rect width="1180" height="208" rx="18" fill="url(#pgrid)"/>
+  <rect x=".5" y=".5" width="1179" height="207" rx="17.5" fill="none" stroke="#d7e5fa" stroke-opacity=".8"/>
+  <text x="44" y="38" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="10.5" fill="#7b8aa3" letter-spacing="2.2">AI CUSTOMER SERVICE · END-TO-END PIPELINE</text>
+  <g><g class="rise" style="animation-delay:0.00s">
+      <rect x="44.5" y="62.5" width="167.7" height="112" rx="14" fill="#ffffff" fill-opacity="0.72" stroke="#d7e5fa"/>
+      <text x="58.0" y="88" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="10" fill="#2563eb" letter-spacing="1.2">01</text>
+      <text x="58.0" y="110" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#0b2340">接入</text>
+      <text x="58.0" y="124" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#7b8aa3">企业微信 · 公众号</text><text x="58.0" y="138" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#7b8aa3">小程序 · 视频号</text>
+      <rect x="58.0" y="160" width="140.7" height="2" rx="1" fill="#2563eb" opacity=".18"/>
+    </g><path d="M215.7 96 L225.7 96" stroke="#9dc2f0" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <g class="rise" style="animation-delay:0.09s">
+      <rect x="229.2" y="62.5" width="167.7" height="112" rx="14" fill="#ffffff" fill-opacity="0.72" stroke="#d7e5fa"/>
+      <text x="242.7" y="88" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="10" fill="#2563eb" letter-spacing="1.2">02</text>
+      <text x="242.7" y="110" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#0b2340">理解</text>
+      <text x="242.7" y="124" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#7b8aa3">意图识别 · 情绪检测</text><text x="242.7" y="138" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#7b8aa3">敏感问题拦截</text>
+      <rect x="242.7" y="160" width="140.7" height="2" rx="1" fill="#2563eb" opacity=".18"/>
+    </g><path d="M400.3 96 L410.3 96" stroke="#9dc2f0" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <g class="rise" style="animation-delay:0.18s">
+      <rect x="413.8" y="62.5" width="167.7" height="112" rx="14" fill="#ffffff" fill-opacity="0.72" stroke="#d7e5fa"/>
+      <text x="427.3" y="88" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="10" fill="#2563eb" letter-spacing="1.2">03</text>
+      <text x="427.3" y="110" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#0b2340">召回</text>
+      <text x="427.3" y="124" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#7b8aa3">RAG 私有向量库</text><text x="427.3" y="138" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#7b8aa3">FAQ / 政策 / PDF</text>
+      <rect x="427.3" y="160" width="140.7" height="2" rx="1" fill="#2563eb" opacity=".18"/>
+    </g><path d="M585.0 96 L595.0 96" stroke="#9dc2f0" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <g class="rise" style="animation-delay:0.27s">
+      <rect x="598.5" y="62.5" width="167.7" height="112" rx="14" fill="#ffffff" fill-opacity="0.72" stroke="#d7e5fa"/>
+      <text x="612.0" y="88" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="10" fill="#2563eb" letter-spacing="1.2">04</text>
+      <text x="612.0" y="110" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#0b2340">生成</text>
+      <text x="612.0" y="124" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#7b8aa3">多模型路由</text><text x="612.0" y="138" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#7b8aa3">GLM · DeepSeek</text>
+      <rect x="612.0" y="160" width="140.7" height="2" rx="1" fill="#2563eb" opacity=".18"/>
+    </g><path d="M769.7 96 L779.7 96" stroke="#9dc2f0" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <g class="rise" style="animation-delay:0.36s">
+      <rect x="783.2" y="62.5" width="167.7" height="112" rx="14" fill="#ffffff" fill-opacity="0.72" stroke="#d7e5fa"/>
+      <text x="796.7" y="88" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="10" fill="#2563eb" letter-spacing="1.2">05</text>
+      <text x="796.7" y="110" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#0b2340">流式</text>
+      <text x="796.7" y="124" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#7b8aa3">SSE 实时推送</text><text x="796.7" y="138" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#7b8aa3">1 000+ 并发</text>
+      <rect x="796.7" y="160" width="140.7" height="2" rx="1" fill="#2563eb" opacity=".18"/>
+    </g><path d="M954.3 96 L964.3 96" stroke="#9dc2f0" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <g class="rise" style="animation-delay:0.45s">
+      <rect x="967.8" y="62.5" width="167.7" height="112" rx="14" fill="#ffffff" fill-opacity="0.72" stroke="#d7e5fa"/>
+      <text x="981.3" y="88" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="10" fill="#2563eb" letter-spacing="1.2">06</text>
+      <text x="981.3" y="110" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#0b2340">闭环</text>
+      <text x="981.3" y="124" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#7b8aa3">转人工 · 满意度</text><text x="981.3" y="138" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#7b8aa3">效果评估回流</text>
+      <rect x="981.3" y="160" width="140.7" height="2" rx="1" fill="#2563eb" opacity=".18"/>
+    </g></g>
+  <text x="44" y="190" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#7b8aa3" letter-spacing=".8">2 000+ merchants · 100 000+ conversations / day · sub-300ms streaming latency</text>
+</svg>

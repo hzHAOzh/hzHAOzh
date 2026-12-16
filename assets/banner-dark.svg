@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 340" width="1180" height="340" role="img" aria-label="张梓豪 Wardell (@hzHAOzh) — Frontend Engineer, AI Agent Applications">
+  <title>张梓豪 Wardell · Frontend Engineer / AI Agent Applications</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1a"/><stop offset=".55" stop-color="#0d1424"/><stop offset="1" stop-color="#111b2e"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#eaf2ff"/><stop offset=".62" stop-color="#7db3ff"/><stop offset="1" stop-color="#7dd3fc"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7db3ff" stop-opacity=".55"/><stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#1b2740" stroke-width=".7" opacity="0.9"/>
+    </pattern>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="52"/></filter>
+    <filter id="glow" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    @keyframes rise { from { transform: translateY(12px); opacity: 0 } to { transform: translateY(0); opacity: 1 } }
+    @keyframes pop  { from { transform: translateY(6px); opacity: 0 } to { transform: translateY(0); opacity: 1 } }
+    @keyframes flow { from { stroke-dashoffset: 26 } to { stroke-dashoffset: 0 } }
+    @keyframes breathe { 0%,100% { opacity: .55 } 50% { opacity: 1 } }
+    .rise,.pop { animation: rise .7s cubic-bezier(.22,1,.36,1) both }
+    .pop { animation-name: pop }
+    .flow { stroke-dasharray: 2 11; animation: flow 1.6s linear infinite }
+    .flow.f1 { animation-duration: 2.1s } .flow.f2 { animation-duration: 1.3s }
+    .hub { animation: breathe 4.5s ease-in-out infinite }
+    @media (prefers-reduced-motion: reduce) { .rise,.pop,.flow,.hub { animation: none } }
+  </style>
+
+  <rect width="1180" height="340" fill="url(#bg)"/>
+  <rect width="1180" height="340" fill="url(#grid)"/>
+  <ellipse cx="150" cy="120" rx="240" ry="150" fill="#1b3a6b" opacity=".55" filter="url(#soft)"/>
+  <ellipse cx="980" cy="250" rx="220" ry="140" fill="#132a4d" opacity=".5" filter="url(#soft)"/>
+  <rect x=".5" y=".5" width="1179" height="339" rx="18" fill="none" stroke="#243450" stroke-opacity=".7"/>
+
+  <g>
+    <g class="rise" style="animation-delay:.05s">
+      <rect x="56" y="46" width="7" height="7" rx="1.6" fill="#7db3ff"/>
+      <text x="74" y="54" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="11" fill="#6c7f9c" letter-spacing="2.6">FRONTEND ENGINEER · AI AGENT APPLICATIONS</text>
+    </g>
+    <g class="rise" style="animation-delay:.16s">
+      <text x="54" y="140" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="66" font-weight="700" fill="url(#ink)" letter-spacing="-1">张梓豪</text>
+      <text x="292" y="140" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="15" fill="#6c7f9c" letter-spacing="1.4">WARDELL · @hzHAOzh</text>
+    </g>
+    <g class="rise" style="animation-delay:.34s">
+      <text x="56" y="184" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="17" fill="#9fb0c9" letter-spacing=".2">用前端工程能力把 AI Agent 落到真实业务里 · 小鹅通 · 2 年经验</text>
+    </g>
+    <g class="rise" style="animation-delay:.48s">
+      <text x="56" y="216" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="12.5" fill="#a8c9ff" letter-spacing=".6">RAG · 意图识别 · 多模型路由 · SSE 流式 · MCP 工具调用 · 人工接管</text>
+    </g>
+    <g class="rise" style="animation-delay:1.25s">
+        <rect x="56.0" y="246" width="63.0" height="30" rx="15" fill="#101c30" stroke="#26395a"/>
+        <text x="87.5" y="265" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="11.5" fill="#a8c9ff" text-anchor="middle" letter-spacing="0.3">Vue 3</text>
+      </g>
+      <g class="rise" style="animation-delay:1.34s">
+        <rect x="128.0" y="246" width="100.0" height="30" rx="15" fill="#101c30" stroke="#26395a"/>
+        <text x="178.0" y="265" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="11.5" fill="#a8c9ff" text-anchor="middle" letter-spacing="0.3">TypeScript</text>
+      </g>
+      <g class="rise" style="animation-delay:1.43s">
+        <rect x="237.0" y="246" width="70.4" height="30" rx="15" fill="#101c30" stroke="#26395a"/>
+        <text x="272.2" y="265" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="11.5" fill="#a8c9ff" text-anchor="middle" letter-spacing="0.3">NestJS</text>
+      </g>
+      <g class="rise" style="animation-delay:1.52s">
+        <rect x="316.4" y="246" width="92.6" height="30" rx="15" fill="#101c30" stroke="#26395a"/>
+        <text x="362.7" y="265" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="11.5" fill="#a8c9ff" text-anchor="middle" letter-spacing="0.3">LangChain</text>
+      </g>
+      <g class="rise" style="animation-delay:1.61s">
+        <rect x="418.0" y="246" width="129.6" height="30" rx="15" fill="#101c30" stroke="#26395a"/>
+        <text x="482.8" y="265" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="11.5" fill="#a8c9ff" text-anchor="middle" letter-spacing="0.3">Web Components</text>
+      </g>
+    <rect x="56" y="300" width="196" height="2" rx="1" fill="url(#fade)"/>
+  </g>
+
+  <g>
+    <rect x="700" y="46" width="420" height="248" rx="22" fill="#0f1a2c" fill-opacity="0.7" stroke="#243450"/>
+    <text x="724" y="74" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#6c7f9c" letter-spacing="2">AGENT RUNTIME</text>
+    <circle cx="1090" cy="70" r="3" fill="#7db3ff" class="hub"/>
+    <path d="M890 80 Q921.9 106.616 962.5 115.4" stroke="#1f3050" stroke-width="0.8" fill="none"/>
+      <path d="M962.5 115.4 Q961.5 155.5 980 191.1" stroke="#1f3050" stroke-width="0.8" fill="none"/>
+      <path d="M980 191.1 Q948.6080000000001 216.13199999999998 933.2 253.2" stroke="#1f3050" stroke-width="0.8" fill="none"/>
+      <path d="M933.2 253.2 Q881.904 237.824 828.4 240.4" stroke="#1f3050" stroke-width="0.8" fill="none"/>
+      <path d="M828.4 240.4 Q822.6360000000001 197.872 798.5 162.4" stroke="#1f3050" stroke-width="0.8" fill="none"/>
+      <path d="M798.5 162.4 Q824.836 135.87599999999998 833.4 99.5" stroke="#1f3050" stroke-width="0.8" fill="none"/>
+      <path d="M833.4 99.5 Q865.096 99.62 890 80" stroke="#1f3050" stroke-width="0.8" fill="none"/>
+    <path class="flow f0" d="M890 172 L890 80" stroke="#3a5b8f" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+      <path class="flow f1" d="M890 172 L962.5 115.4" stroke="#3a5b8f" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+      <path class="flow f2" d="M890 172 L980 191.1" stroke="#3a5b8f" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+      <path class="flow f0" d="M890 172 L933.2 253.2" stroke="#3a5b8f" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+      <path class="flow f1" d="M890 172 L828.4 240.4" stroke="#3a5b8f" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+      <path class="flow f2" d="M890 172 L798.5 162.4" stroke="#3a5b8f" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+      <path class="flow f0" d="M890 172 L833.4 99.5" stroke="#3a5b8f" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+    <circle cx="890" cy="172" r="26" fill="#60a5fa" fill-opacity=".12"/>
+    <circle cx="890" cy="172" r="17" fill="#60a5fa" filter="url(#glow)" class="hub"/>
+    <circle cx="890" cy="172" r="6" fill="#0b1220"/>
+    <text x="890" y="212" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#a8c9ff" text-anchor="middle" letter-spacing="1">AGENT</text>
+    <g class="pop" style="animation-delay:1.10s">
+        <circle cx="890" cy="80" r="14" fill="#132038" stroke="#31527f" stroke-width="1"/>
+        <circle cx="890" cy="80" r="3" fill="#7db3ff"/>
+        <text x="890" y="106" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#6c7f9c" text-anchor="middle" letter-spacing="0.4">Vue 3</text>
+      </g>
+      <g class="pop" style="animation-delay:1.18s">
+        <circle cx="962.5" cy="115.4" r="14" fill="#132038" stroke="#31527f" stroke-width="1"/>
+        <circle cx="962.5" cy="115.4" r="3" fill="#7db3ff"/>
+        <text x="962.5" y="141.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#6c7f9c" text-anchor="middle" letter-spacing="0.4">NestJS</text>
+      </g>
+      <g class="pop" style="animation-delay:1.26s">
+        <circle cx="980" cy="191.1" r="14" fill="#132038" stroke="#31527f" stroke-width="1"/>
+        <circle cx="980" cy="191.1" r="3" fill="#7db3ff"/>
+        <text x="980" y="217.1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#6c7f9c" text-anchor="middle" letter-spacing="0.4">RAG</text>
+      </g>
+      <g class="pop" style="animation-delay:1.34s">
+        <circle cx="933.2" cy="253.2" r="14" fill="#132038" stroke="#31527f" stroke-width="1"/>
+        <circle cx="933.2" cy="253.2" r="3" fill="#7db3ff"/>
+        <text x="933.2" y="279.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#6c7f9c" text-anchor="middle" letter-spacing="0.4">LLM</text>
+      </g>
+      <g class="pop" style="animation-delay:1.42s">
+        <circle cx="828.4" cy="240.4" r="14" fill="#132038" stroke="#31527f" stroke-width="1"/>
+        <circle cx="828.4" cy="240.4" r="3" fill="#7db3ff"/>
+        <text x="828.4" y="266.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#6c7f9c" text-anchor="middle" letter-spacing="0.4">MCP</text>
+      </g>
+      <g class="pop" style="animation-delay:1.50s">
+        <circle cx="798.5" cy="162.4" r="14" fill="#132038" stroke="#31527f" stroke-width="1"/>
+        <circle cx="798.5" cy="162.4" r="3" fill="#7db3ff"/>
+        <text x="798.5" y="188.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#6c7f9c" text-anchor="middle" letter-spacing="0.4">SSE</text>
+      </g>
+      <g class="pop" style="animation-delay:1.58s">
+        <circle cx="833.4" cy="99.5" r="14" fill="#132038" stroke="#31527f" stroke-width="1"/>
+        <circle cx="833.4" cy="99.5" r="3" fill="#7db3ff"/>
+        <text x="833.4" y="125.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9.5" fill="#6c7f9c" text-anchor="middle" letter-spacing="0.4">Eval</text>
+      </g>
+    <text x="1024" y="284" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', monospace" font-size="9" fill="#6c7f9c" letter-spacing="1.4">1 000+ SSE · 300ms</text>
+  </g>
+</svg>
