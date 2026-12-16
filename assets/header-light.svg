@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 156" width="840" height="156" role="img" aria-label="wardell @hzHAOzh">
+  <defs>
+    <pattern id="grid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#eaeef2" stroke-width="0.75" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="840" height="156" rx="8" fill="#f6f8fa" />
+  <rect width="840" height="156" rx="8" fill="url(#grid-light)" />
+  <rect x="0.5" y="0.5" width="839" height="155" rx="7.5" fill="none" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- Corner precision markers -->
+  <path d="M 20 28 L 20 20 L 28 20" fill="none" stroke="#8c959f" stroke-width="1.2" />
+  <path d="M 812 20 L 820 20 L 820 28" fill="none" stroke="#8c959f" stroke-width="1.2" />
+  <path d="M 20 128 L 20 136 L 28 136" fill="none" stroke="#8c959f" stroke-width="1.2" />
+  <path d="M 812 136 L 820 136 L 820 128" fill="none" stroke="#8c959f" stroke-width="1.2" />
+
+  <!-- Top metadata line -->
+  <text x="40" y="42" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.2">
+    // PROFILE · @hzHAOzh
+  </text>
+  <circle cx="790" cy="38" r="3" fill="#0969da" />
+
+  <!-- Main identity -->
+  <text x="40" y="90" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="-0.5">
+    wardell
+  </text>
+
+  <!-- Slogan placeholder -->
+  <text x="40" y="122" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="0.2">
+    Simplicity is an engineering discipline. · 极简即工程美学
+  </text>
+</svg>
