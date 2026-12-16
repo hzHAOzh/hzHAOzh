@@ -2,7 +2,6 @@
 /**
  * Builds the hand-tuned SVG artwork for the profile README.
  *   assets/banner-{light,dark}.svg    hero banner, animated agent graph
- *   assets/pipeline-{light,dark}.svg  AI customer-service pipeline strip
  * Both themes share one geometry spec so they can never drift apart.
  */
 import { writeFileSync, mkdirSync } from "node:fs";
@@ -176,64 +175,8 @@ function banner(t, name) {
 `;
 }
 
-/* ── AI customer-service pipeline strip ──────────────────────────────────── */
-const STEPS = [
-  ["01", "接入", "企业微信 · 公众号\n小程序 · 视频号"],
-  ["02", "理解", "意图识别 · 情绪检测\n敏感问题拦截"],
-  ["03", "召回", "RAG 私有向量库\nFAQ / 政策 / PDF"],
-  ["04", "生成", "多模型路由\nGLM · DeepSeek"],
-  ["05", "流式", "SSE 实时推送\n1 000+ 并发"],
-  ["06", "闭环", "转人工 · 满意度\n效果评估回流"],
-];
-
-function pipeline(t) {
-  const W = 1180, H = 208;
-  const gap = 16, padX = 44, top = 62;
-  const cw = (W - padX * 2 - gap * (STEPS.length - 1)) / STEPS.length;
-  const cards = STEPS.map(([n, title, desc], i) => {
-    const x = padX + i * (cw + gap);
-    const lines = desc.split("\n");
-    const body = lines
-      .map((l, j) => `<text x="${(x + 14).toFixed(1)}" y="${top + 62 + j * 14}" font-family="${MONO}" font-size="9.5" fill="${t.faint}">${l}</text>`)
-      .join("");
-    const arrow = i < STEPS.length - 1
-      ? `<path d="M${(x + cw + 3).toFixed(1)} ${top + 34} L${(x + cw + gap - 3).toFixed(1)} ${top + 34}" stroke="${t.edge}" stroke-width="1.2" stroke-dasharray="3 3"/>`
-      : "";
-    return `<g class="rise" style="animation-delay:${(i * 0.09).toFixed(2)}s">
-      <rect x="${(x + 0.5).toFixed(1)}" y="${top + 0.5}" width="${(cw - 1).toFixed(1)}" height="112" rx="14" fill="${t.panel}" fill-opacity="${t.panelOpacity}" stroke="${t.panelStroke}"/>
-      <text x="${(x + 14).toFixed(1)}" y="${top + 26}" font-family="${MONO}" font-size="10" fill="${t.accent}" letter-spacing="1.2">${n}</text>
-      <text x="${(x + 14).toFixed(1)}" y="${top + 48}" font-family="${SANS}" font-size="14" font-weight="600" fill="${t.ink}">${title}</text>
-      ${body}
-      <rect x="${(x + 14).toFixed(1)}" y="${top + 98}" width="${(cw - 28).toFixed(1)}" height="2" rx="1" fill="${t.accent}" opacity=".18"/>
-    </g>${arrow}`;
-  }).join("\n    ");
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="AI 智能客服链路：接入 — 理解 — 召回 — 生成 — 流式 — 闭环">
-  <title>AI 客服链路 · 从微信生态接入到效果评估的完整闭环</title>
-  <defs>
-    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="${t.bg[0]}"/><stop offset="1" stop-color="${t.bg[2]}"/>
-    </linearGradient>
-    <pattern id="pgrid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <path d="M26 0H0V26" fill="none" stroke="${t.grid}" stroke-width=".6" opacity="${t.gridOpacity}"/>
-    </pattern>
-  </defs>
-  <style>@keyframes rise { from { transform: translateY(8px); opacity: 0 } to { transform: translateY(0); opacity: 1 } }
-  .rise { animation: rise .65s cubic-bezier(.22,1,.36,1) both }
-  @media (prefers-reduced-motion: reduce) { .rise { animation: none } }</style>
-  <rect width="${W}" height="${H}" rx="18" fill="url(#pbg)"/>
-  <rect width="${W}" height="${H}" rx="18" fill="url(#pgrid)"/>
-  <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="17.5" fill="none" stroke="${t.panelStroke}" stroke-opacity=".8"/>
-  <text x="${padX}" y="38" font-family="${MONO}" font-size="10.5" fill="${t.faint}" letter-spacing="2.2">AI CUSTOMER SERVICE · END-TO-END PIPELINE</text>
-  <g>${cards}</g>
-  <text x="${padX}" y="${H - 18}" font-family="${MONO}" font-size="9.5" fill="${t.faint}" letter-spacing=".8">2 000+ merchants · 100 000+ conversations / day · sub-300ms streaming latency</text>
-</svg>
-`;
-}
-
 for (const [key, t] of Object.entries(THEMES)) {
   mkdirSync(resolve(ROOT, "assets"), { recursive: true });
   writeFileSync(resolve(ROOT, `assets/banner-${key}.svg`), banner(t, key));
-  writeFileSync(resolve(ROOT, `assets/pipeline-${key}.svg`), pipeline(t, key));
-  console.log(`wrote assets/banner-${key}.svg, assets/pipeline-${key}.svg`);
+  console.log(`wrote assets/banner-${key}.svg`);
 }

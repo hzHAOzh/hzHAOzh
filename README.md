@@ -3,12 +3,11 @@
   ─────────────────────────────────────────────────────────────
   视觉资源全部由本仓库脚本生成，无第三方图床依赖：
     assets/banner-{light,dark}.svg     ← scripts/build-assets.mjs
-    assets/pipeline-{light,dark}.svg   ← scripts/build-assets.mjs
     profile/stats-{light,dark}.svg     ← scripts/generate-stats.mjs（GitHub Actions 每日更新）
   修改文案后重新执行 `node scripts/build-assets.mjs` 即可。
   资源统一用仓库相对路径（GitHub 会重写成 /raw/ 地址）；若某些客户端不识别
-  `<source srcset>` 的深浅色切换，可把 srcset 换成
-  https://raw.githubusercontent.com/hzHAOzh/hzHAOzh/main/... 的绝对地址。
+  `<source srcset>` 的深浅色切换，可把 srcset 换成 raw.githubusercontent.com
+  上 main 分支的绝对地址。
   隐私约定：本页不包含手机号、住址、证件等敏感信息。
 -->
 
@@ -74,18 +73,6 @@
   </tr>
 </table>
 
-## <img src="https://api.iconify.design/tabler/route.svg?color=%233b82f6" width="20" align="bottom" alt=""> AI 客服链路 · Pipeline
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg">
-    <img src="./assets/pipeline-light.svg" width="100%" alt="AI 智能客服端到端链路">
-  </picture>
-</p>
-
-> 服务 **2 000+ 商家**，日均处理 **10 万+** 咨询；SSE 长连接支撑 **1 000+** 并发会话，单条推送延迟 **< 300ms**。
-
 ## <img src="https://api.iconify.design/tabler/building-bank.svg?color=%233b82f6" width="20" align="bottom" alt=""> 经历 · Experience
 
 <table>
@@ -104,28 +91,6 @@
     </td>
   </tr>
 </table>
-
-## <img src="https://api.iconify.design/tabler/rocket.svg?color=%233b82f6" width="20" align="bottom" alt=""> 精选工作 · Selected Work
-
-**① AI 智能客服平台** ｜ `Vue 3` `TypeScript` `NestJS` `LangChain` `MongoDB` `SSE`
-
-- 提出并主导项目从 0 到落地的完整开发，覆盖前端管理台、AI 后端与微信生态（企业微信 / 公众号 / 小程序 / 视频号）接入。
-- 基于 LangChain 封装 **GLM、DeepSeek 等多模型请求**，按咨询类型路由并配套提示词工程策略。
-- 设计会话管理：长期上下文、暂停 / 继续 / 转人工；敏感问题与负面情绪自动升级人工。
-- 基于 RAG 搭建私有向量库，支持 PDF / Doc / Excel 解析（pdf-parse、mammoth、xlsx）入库；内置效果评估（满意度、解决率、转化率）回流调优 Prompt。
-
-**② 新零售商城 + 店铺装修低代码平台** ｜ `Vue` `Nuxt` `QianKun` `Vite` `i18n`
-
-- 探索 **Agent 操作助手** 交互方案，把复杂多步骤管理台操作转成对话式任务执行。
-- 微前端治理：主应用与多子应用独立开发 / 部署 / 按需加载，支撑多业务线并行迭代。
-- 攻克 **Vue 2 / Vue 3 混跑**：双运行时桥接，让 Vue 2 遗产组件无需重写即可运行在 Vue 3 编辑器中。
-- Nuxt 首屏优化：SSR / CSR 混合渲染、路由级代码分割、组件懒加载、接口缓存与骨架屏；i18n 接入 **15 种语言**。
-
-**③ XiaoeDesign 移动端组件库** ｜ `Quarkc` `Web Components` `Vite` `Monorepo`
-
-- 基于 Web Components 输出标准 Custom Element，**40+ 组件** 可跨框架复用。
-- Monorepo 拆分组件库与图标库，ESM 按需 + UMD 全量双构建，**按需引入体积减少 70%+**。
-- 设计 Design Token 体系（`--xed-*` 变量注入 + CSS Parts 穿透），解决 Shadow DOM 样式隔离下的主题定制与运行时换肤。
 
 ## <img src="https://api.iconify.design/tabler/chart-bar.svg?color=%233b82f6" width="20" align="bottom" alt=""> GitHub
 
