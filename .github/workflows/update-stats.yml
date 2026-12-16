@@ -26,7 +26,9 @@ jobs:
       # 脚本自带失败保护：接口异常时以非 0 退出且不覆盖既有 SVG
       - name: Render stats card
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # 可选：配置 STATS_TOKEN（fine-grained 或 classic PAT，含 read:user）才能统计到私有仓库贡献；
+          # 未配置时退回默认 GITHUB_TOKEN，只能看到公开贡献，脚本会自动跳过写入而不是写坏卡片。
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
         run: node scripts/generate-stats.mjs --user ${{ github.repository_owner }}
 
       - name: Commit if changed

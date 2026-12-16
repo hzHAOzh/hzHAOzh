@@ -159,9 +159,33 @@ function render(t, data) {
 `;
 }
 
+// 已提交卡片里的贡献总数：用来识别“token 看不到私有贡献”导致的降级。
+function committedTotal() {
+  try {
+    const svg = readFileSync(resolve(OUT_DIR, "stats-light.svg"), "utf8");
+    const m = svg.match(/contributions: (\d+)/);
+    return m ? Number(m[1]) : 0;
+  } catch {
+    return 0;
+  }
+}
+
 try {
   const data = await load();
   if (!data?.data?.user?.contributionsCollection) throw new Error("unexpected payload shape");
+
+  // 仓库默认的 GITHUB_TOKEN 只能看到公开贡献，私有仓库的贡献会被漏掉，
+  // 渲染出来的卡片会明显“缩水”。这时宁可跳过，也不要把已经正确的卡片写坏。
+  const next = Number(data.data.user.contributionsCollection.contributionCalendar.totalContributions);
+  const prev = committedTotal();
+  if (process.env.STATS_GUARD !== "off" && prev >= 100 && next < prev * 0.5) {
+    console.log(
+      `[generate-stats] skipped: fetched ${next} contributions but the committed card has ${prev}. ` +
+      `This token likely cannot see private contributions — set a STATS_TOKEN secret (read:user) to refresh for real.`
+    );
+    process.exit(0);
+  }
+
   mkdirSync(OUT_DIR, { recursive: true });
   for (const [key, t] of Object.entries(THEMES)) {
     writeFileSync(resolve(OUT_DIR, `stats-${key}.svg`), render(t, data));
