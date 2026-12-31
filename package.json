@@ -1,0 +1,11 @@
+{
+  "name": "hzhaozh-profile",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build:assets": "node scripts/build-assets.mjs",
+    "build:stats": "node scripts/generate-stats.mjs"
+  }
+}
