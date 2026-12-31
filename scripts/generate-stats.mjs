@@ -46,6 +46,7 @@ async function load() {
     method: "POST",
     headers: { Authorization: `bearer ${token}`, "Content-Type": "application/json", "User-Agent": "profile-stats" },
     body: JSON.stringify({ query, variables: { login: LOGIN, from, to } }),
+    signal: AbortSignal.timeout(30_000),
   });
   const json = await res.json();
   if (!res.ok || json.errors) throw new Error(`GitHub API error: ${res.status} ${JSON.stringify(json.errors ?? json)}`);
