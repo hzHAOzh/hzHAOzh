@@ -161,11 +161,12 @@ function render(t, data) {
 }
 
 // 已提交卡片里的贡献总数：用来识别“token 看不到私有贡献”导致的降级。
-function committedTotal() {
+// 贡献数按自然年统计，跨年后会归零，因此只与同一年的卡片比较。
+function committedTotal(year) {
   try {
     const svg = readFileSync(resolve(OUT_DIR, "stats-light.svg"), "utf8");
-    const m = svg.match(/contributions: (\d+)/);
-    return m ? Number(m[1]) : 0;
+    const m = svg.match(/(\d{4}) contributions: (\d+)/);
+    return m && m[1] === year ? Number(m[2]) : 0;
   } catch {
     return 0;
   }
@@ -177,8 +178,10 @@ try {
 
   // 仓库默认的 GITHUB_TOKEN 只能看到公开贡献，私有仓库的贡献会被漏掉，
   // 渲染出来的卡片会明显“缩水”。这时宁可跳过，也不要把已经正确的卡片写坏。
-  const next = Number(data.data.user.contributionsCollection.contributionCalendar.totalContributions);
-  const prev = committedTotal();
+  const cal = data.data.user.contributionsCollection.contributionCalendar;
+  const next = Number(cal.totalContributions);
+  const year = cal.weeks[0]?.contributionDays[0]?.date.slice(0, 4) ?? String(new Date().getUTCFullYear());
+  const prev = committedTotal(year);
   if (process.env.STATS_GUARD !== "off" && prev >= 100 && next < prev * 0.5) {
     console.log(
       `[generate-stats] skipped: fetched ${next} contributions but the committed card has ${prev}. ` +
