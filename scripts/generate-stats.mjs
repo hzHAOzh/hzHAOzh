@@ -83,8 +83,8 @@ function render(t, data) {
 
   const W = 1180, gridX = 54, gridY = 150, gapX = 4, gapY = 4;
   const cols = Math.ceil(cells.length / 7);
-  // 让热力格自适应列数，始终铺满卡片宽度，不留下空白带
-  const cell = Math.max(8, Math.floor((W - gridX * 2) / cols) - gapX);
+  // 热力格随列数自适应；年初列数很少，需限制上限，避免格子和卡片被撑到巨大
+  const cell = Math.min(22, Math.max(8, Math.floor((W - gridX * 2) / cols) - gapX));
   const level = (c) => (c === 0 ? 0 : c <= max * 0.15 ? 1 : c <= max * 0.35 ? 2 : c <= max * 0.68 ? 3 : 4);
   const op = [0, 0.28, 0.48, 0.72, 1];
 
